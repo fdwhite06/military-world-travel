@@ -767,7 +767,7 @@ input[type=range]{width:100%;accent-color:#EF9F27;cursor:pointer}
 <div id="header">
   <div>
     <h1><img src="/mwt-logo-header-reversed.svg" alt="Military World Travel" width="178" height="46"/></h1>
-    <div class="sub">U.S. Army Installations — Germany · Use the year slider to travel through time</div>
+    <div class="sub">U.S. Army Installations — Germany and Vicenza, Italy · Use the year slider to travel through time</div>
     <a class="gift-link" href="/sample-gift-map.html">Sample gift map</a>
   </div>
   <button id="header-contribute" type="button" onclick="openContribute()">Add what you remember</button>
@@ -810,7 +810,7 @@ input[type=range]{width:100%;accent-color:#EF9F27;cursor:pointer}
     </div>
     <div id="ip">
       <div id="welcome">
-        <button class="contrib-cta" type="button" onclick="openContribute()">Stationed in Germany? Add what you remember</button>
+        <button class="contrib-cta" type="button" onclick="openContribute()">Stationed in Germany or Italy? Add what you remember</button>
         <h2>Click any marker on the map</h2>
         <p>Gold star = founder's 3 assignments<br>Red H = 7th MEDCOM hospitals<br>Blue = Army posts<br>Green = AFRC<br>Coral = Berlin Brigade<br>White ? = reported by the community<br>Gold check = confirmed by the community<br><br>Faded markers = closed at selected year</p>
         <div class="zoom-btns">
@@ -818,6 +818,7 @@ input[type=range]{width:100%;accent-color:#EF9F27;cursor:pointer}
           <button onclick="map.setView([50.05383,10.17118],15)">Conn Barracks, Schweinfurt</button>
           <button onclick="map.setView([49.37552,8.68556],15)">Nachrichten Kaserne, Heidelberg</button>
           <button onclick="map.setView([50.2,10.2],7)">Full Germany view</button>
+          <button onclick="map.setView([45.54606,11.58189],13)">Caserma Ederle, Vicenza</button>
         </div>
       </div>
       <div id="detail" style="display:none">
@@ -901,9 +902,9 @@ const D=[
    tags:[{l:'Founder\'s 1st assignment',c:'ta'},{l:'Clinic → Würzburg ACH',c:'tr'},{l:'1st Bde 3rd Inf Div 1958–96',c:'tu'},{l:'Closed 2014',c:'ts'}],
    clinics:[],sources:[{l:'USArmyGermany.com: Schweinfurt photos & history',u:'https://www.usarmygermany.com/USAREUR_City_Schweinfurt.htm'},{l:'Mihalko Family: Conn Barracks photos & maps',u:'http://www.mihalko-family.com/Conn%20Barracks.htm'},{l:'Corps of Engineers site map PDF',u:'https://cdn0.scrvt.com/8a7fb8c945e2d564ea89e3facb7da507/c5f16fd49e839676/2553f131e4dd/conn_master_all.pdf'},{l:'Wikipedia: USAG Schweinfurt',u:'https://en.wikipedia.org/wiki/U.S._Army_Garrison_Schweinfurt'}],conf:'high',addr:'Near Geldersheim, Conn-Barracks-Straße, Schweinfurt (Fred confirmed coordinates)'},
 
-  {id:'97th',name:'USAH Frankfurt (97th General Hospital)',sub:'Frankfurt · Founder\'s 2nd assignment',lat:50.1403,lon:8.6948,g:'yours',c:'#EF9F27',l:'★',s:24,open:1945,close:1992,
-   body:'Built Luftwaffe 1941. U.S. Army hospital from 1945, serving the Frankfurt Military Community. Redesignated USAH Frankfurt 1954. Address: Gießener Straße 30, 60435 Frankfurt am Main — on the east side of the Frankfurter Nordfriedhof (North Cemetery). Satellite clinics at Friedberg (Ray Barracks), Giessen, Darmstadt, Butzbach, and Hanau. Closed 1992. Now the U.S. Consulate General Frankfurt. Current address confirms exact location.',
-   tags:[{l:'Founder\'s 2nd assignment',c:'ta'},{l:'Hospital — 7th MEDCOM',c:'tr'},{l:'Closed 1992',c:'ts'},{l:'Now U.S. Consulate',c:'ts'}],
+  {id:'97th',name:'USAH Frankfurt (97th General Hospital)',sub:'Frankfurt · Founder\'s 2nd assignment',lat:50.1403,lon:8.6948,g:'yours',c:'#EF9F27',l:'★',s:24,open:1945,close:1994,
+   body:'Built Luftwaffe 1941. U.S. Army hospital from 1945, serving the Frankfurt Military Community. Redesignated USAH Frankfurt 1954. Address: Gießener Straße 30, 60435 Frankfurt am Main — on the east side of the Frankfurter Nordfriedhof (North Cemetery). Satellite clinics at Friedberg (Ray Barracks), Giessen, Darmstadt, Butzbach, and Hanau. Closure ceremony held June 3, 1994. Now the U.S. Consulate General Frankfurt. Current address confirms exact location.',
+   tags:[{l:'Founder\'s 2nd assignment',c:'ta'},{l:'Hospital — 7th MEDCOM',c:'tr'},{l:'Closed 1994',c:'ts'},{l:'Now U.S. Consulate',c:'ts'}],
    clinics:[{n:'Ray Barracks clinic',d:'Friedberg · 3rd Armored Div'},{n:'Gibbs Kaserne clinic',d:'Giessen'},{n:'Kelley Barracks clinic',d:'Darmstadt'},{n:'Linden Kaserne clinic',d:'Butzbach'},{n:'Hanau area clinic',d:'Pioneer/Fliegerhorst'}],
    sources:[{l:'Columbia.edu: rare 1952 aerial photo',u:'https://www.columbia.edu/~fdc/.tmp/ffmmisc/97thgeneral_1952.html'}],conf:'high',addr:'Gießener Straße 30, 60435 Frankfurt am Main'},
 
@@ -1125,6 +1126,20 @@ const D=[
   {id:"hammonds",name:"Hammonds Barracks, Mannheim-Seckenheim",sub:"Barracks \u00b7 Closed",lat:49.4711,lon:8.55205,g:'posts',c:'#378ADD',l:"",s:12,open:1945,close:2013,body:"Barracks in Mannheim-Seckenheim. Now a conversion site. Closing year approximate.",tags:[{l:"Closed",c:"ts"}],clinics:[],sources:[{l:"USArmyGermany.com: Heidelberg photos & history",u:"https://www.usarmygermany.com/USAREUR_City_Heidelberg.htm"}],conf:"medium",addr:"Seckenheim, Mannheim (matched by name in OpenStreetMap)"},
 
   {id:'hd_px',name:'Heidelberg Shopping Center (PX compound)',sub:'Heidelberg · Closed ~2013',lat:49.40368,lon:8.66980,g:'posts',c:'#378ADD',l:'',s:12,open:1950,close:2013,body:"Main PX and shopping compound for the Heidelberg military community, just west of the Hauptbahnhof. The area also held the housing office and other support facilities, with a German Kantine across the street from the PX. Closing year approximate.",tags:[{l:'PX / shopping',c:'tu'},{l:'Housing office',c:'ts'},{l:'German Kantine across the street',c:'ts'}],clinics:[],sources:[{l:'Wikipedia: USAG Heidelberg',u:'https://en.wikipedia.org/wiki/United_States_Army_Garrison_Heidelberg'},{l:'USArmyGermany.com: Heidelberg photos & history',u:'https://www.usarmygermany.com/USAREUR_City_Heidelberg.htm'}],conf:'high',addr:'Southwest of Heidelberg Hauptbahnhof (pin checked on satellite)'},
+
+  // ── HEIDELBERG USEUCOM 2008 MAP GAPS (added Dec 2026) ──
+  {id:'mccully',name:'McCully Barracks, Wackernheim',sub:'Rhineland-Palatinate · Still active',lat:49.96711,lon:8.11931,g:'posts',c:'#378ADD',l:'',s:13,open:1945,close:9999,
+   body:'Former Wackernheim Kaserne west of Mainz, named McCully Barracks on Oct 1, 1951 for 1st Lt. William C. McCully. Cold War home of 8th Infantry Division units, including the 8th Medical Battalion, missile artillery, and later 1st Battalion, 59th Air Defense Artillery. Most troop operations wound down in 2008, but the post stayed open as a logistics hub. Now McCully Support Center, part of USAG Wiesbaden.',
+   tags:[{l:'Still active',c:'tg'},{l:'USAG Wiesbaden',c:'tu'},{l:'Mainz community',c:'tu'}],clinics:[],
+   sources:[{l:'USArmyGermany.com: Mainz installations',u:'https://www.usarmygermany.com/USAREUR_City_Mainz.htm'},{l:'Military OneSource: USAG Wiesbaden',u:'https://installations.militaryonesource.mil/in-depth-overview/usag-wiesbaden'},{l:'Stars and Stripes: McCully renovation (2010)',u:'https://www.stripes.com/news/2010-03-12/owls-an-obstacle-to-mccully-barracks-renovation-1947563.html'}],conf:'high',addr:'Ober-Olmer-Straße, 55263 Wackernheim (OpenStreetMap McCully Barracks)'},
+  {id:'anderson_dx',name:'Anderson Barracks, Dexheim',sub:'Rhineland-Palatinate · Closed 2009',lat:49.85078,lon:8.29243,g:'posts',c:'#378ADD',l:'',s:13,open:1953,close:2009,
+   body:'Opened 1953 as a Bad Kreuznach sub-community, on Nierstein/Schwabsburg land beside Dexheim, south of Mainz. Longtime home of the 12th Engineer Battalion, 8th Infantry Division, later the 123rd Main Support Battalion. The last combat unit inactivated in June 2008; the Army returned the barracks and Dexheim housing to Germany at the end of 2009.',
+   tags:[{l:'Closed 2009',c:'ts'},{l:'8th Inf Div / 123rd MSB',c:'tu'}],clinics:[],
+   sources:[{l:'Army.mil: Dexheim facilities returned (2009)',u:'https://www.army.mil/article/32326/german_landlords_reclaim_u_s_facilities_in_dexheim'},{l:'Wikipedia (German): Anderson Barracks',u:'https://de.wikipedia.org/wiki/Anderson_Barracks_(Nierstein)'},{l:'Stars and Stripes: Dexheim winds down (2008)',u:'https://www.stripes.com/news/2008-04-14/dexheim-winds-down-1937467.html'}],conf:'high',addr:'B 420 between Dexheim and Köngernheim, Nierstein-Schwabsburg (OpenStreetMap Anderson Barracks)'},
+  {id:'ederle',name:'Caserma Ederle, Vicenza',sub:'Italy · USAG Italy · Still active',lat:45.54606,lon:11.58189,g:'posts',c:'#378ADD',l:'',s:13,open:1955,close:9999,
+   body:'Main U.S. Army post in Vicenza, Italy. The first SETAF troops arrived on Sept 29, 1955 after leaving Austria; SETAF headquarters moved here from Verona in 1965. Today it is headquarters of U.S. Army Garrison Italy and a home of SETAF-Africa and the 173rd Airborne Brigade. Still active. Named for Italian World War I hero Maj. Carlo Ederle.',
+   tags:[{l:'Still active',c:'tg'},{l:'USAG Italy / SETAF',c:'tu'},{l:'173rd Airborne Brigade',c:'tu'}],clinics:[],
+   sources:[{l:'USAG Italy: History',u:'https://home.army.mil/italy/about/history'},{l:'Wikipedia: Caserma Ederle',u:'https://en.wikipedia.org/wiki/Caserma_Ederle'},{l:'USArmyGermany.com: SETAF units',u:'https://www.usarmygermany.com/units/SETAF%20Units/USAREUR_SETAF.htm'}],conf:'high',addr:'Caserma Ederle, Via Giambattista Brocchi, 36100 Vicenza (OpenStreetMap)'},
 ];
 
 
