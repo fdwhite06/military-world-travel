@@ -33,15 +33,21 @@ header{
 header h1{font-size:15px;font-weight:600;line-height:0}
 header h1 a{display:inline-block;line-height:0}
 header h1 img{height:46px;width:auto;display:block}
-header .home{
+header nav{
   margin-left:auto;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 16px;
+  align-items:center;
+}
+header nav a{
   color:rgba(255,255,255,.82);
   font-size:13px;
   text-decoration:underline;
   text-underline-offset:2px;
   padding:8px 0;
 }
-header .home:hover{color:#fff}
+header nav a:hover{color:#fff}
 main{
   max-width:760px;
   margin:0 auto;
@@ -118,6 +124,7 @@ h2{
 }
 @media (max-width:640px){
   header h1 img{height:40px}
+  header nav{margin-left:0;width:100%}
   main{padding:22px 14px 36px}
   h2{font-size:24px}
   .pdf{width:100%}
@@ -127,7 +134,10 @@ h2{
 <body>
 <header>
   <h1><a href="/"><img src="/mwt-logo-header-reversed.svg" alt="Military World Travel" width="178" height="46"/></a></h1>
-  <a class="home" href="/">Back to the map</a>
+  <nav>
+    <a href="/request-map.html">Request a custom map</a>
+    <a href="/">Back to the map</a>
+  </nav>
 </header>
 <main>
   <p class="kicker">Sample gift map</p>

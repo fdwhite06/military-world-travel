@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Request a Custom Career Map | Military World Travel</title>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<meta name="description" content="Request a custom duty-station career map for a retirement, farewell, PCS, or family keepsake."/>
+<meta property="og:title" content="Request a Custom Career Map"/>
+<meta property="og:description" content="Request a custom duty-station career map for a retirement, farewell, PCS, or family keepsake."/>
+<meta property="og:image" content="https://military-world-travel.netlify.app/mwt-icon.png"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:#f6f3ee;
+  color:#1b2733;
+  min-height:100vh;
+}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid #C9962E;
+  outline-offset:3px;
+}
+header{
+  background:#04294A;
+  color:#fff;
+  padding:8px 16px;
+  display:flex;
+  align-items:center;
+  gap:12px 16px;
+  flex-wrap:wrap;
+}
+header h1{font-size:15px;font-weight:600;line-height:0}
+header h1 a{display:inline-block;line-height:0}
+header h1 img{height:46px;width:auto;display:block}
+header nav{
+  margin-left:auto;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 16px;
+  align-items:center;
+}
+header nav a{
+  color:rgba(255,255,255,.82);
+  font-size:13px;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  padding:8px 0;
+}
+header nav a:hover{color:#fff}
+main{
+  max-width:640px;
+  margin:0 auto;
+  padding:28px 16px 48px;
+}
+.kicker{
+  color:#04294A;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.kicker::after{
+  content:"";
+  display:block;
+  width:48px;
+  height:2px;
+  margin-top:10px;
+  background:#C9962E;
+}
+h2{
+  margin:14px 0 10px;
+  color:#04294A;
+  font-size:28px;
+  line-height:1.25;
+  font-weight:600;
+  letter-spacing:-.01em;
+}
+.lead{
+  font-size:16px;
+  line-height:1.55;
+  color:#44525f;
+  max-width:38em;
+}
+form{margin-top:8px}
+label{
+  display:block;
+  margin-top:16px;
+  font-weight:600;
+  font-size:14px;
+  color:#04294A;
+}
+input,select,textarea{
+  display:block;
+  width:100%;
+  margin-top:6px;
+  padding:10px 12px;
+  font:inherit;
+  font-size:16px;
+  color:#1b2733;
+  background:#fff;
+  border:1px solid #c5bba8;
+  border-radius:6px;
+}
+textarea{resize:vertical;min-height:96px}
+button{
+  margin-top:20px;
+  width:100%;
+  min-height:48px;
+  padding:12px 16px;
+  font:inherit;
+  font-size:16px;
+  font-weight:600;
+  background:#04294A;
+  color:#fff;
+  border:0;
+  border-radius:6px;
+  cursor:pointer;
+}
+button:hover{background:#0B3C66}
+.hide{
+  position:absolute;
+  left:-9999px;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+}
+.disclaimer{
+  margin-top:28px;
+  padding-top:16px;
+  border-top:1px solid #e0d6c4;
+  font-size:13px;
+  line-height:1.5;
+  color:#5c5348;
+  max-width:40em;
+}
+@media (max-width:640px){
+  header h1 img{height:40px}
+  header nav{margin-left:0;width:100%}
+  main{padding:22px 14px 36px}
+  h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="/"><img src="/mwt-logo-header-reversed.svg" alt="Military World Travel" width="178" height="46"/></a></h1>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/sample-gift-map.html">Sample gift map</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Custom career map</p>
+  <h2>Request a Custom Career Map</h2>
+  <p class="lead">Tell us about the service member and the places they served. We will reply by email with next steps. No payment is taken on this form.</p>
+  <form name="custom-map-request" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="custom-map-request"/>
+    <p class="hide"><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
+    <label for="requester_name">Your name
+      <input id="requester_name" type="text" name="requester_name" required autocomplete="name"/>
+    </label>
+    <label for="email">Email
+      <input id="email" type="email" name="email" required autocomplete="email"/>
+    </label>
+    <label for="service_member">Service member name, rank, and branch
+      <input id="service_member" type="text" name="service_member"/>
+    </label>
+    <label for="occasion">Occasion
+      <select id="occasion" name="occasion">
+        <option>Retirement</option>
+        <option>Farewell / PCS</option>
+        <option>Family Keepsake</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label for="duty_stations">Duty stations and years
+      <textarea id="duty_stations" name="duty_stations" rows="6" placeholder="Example: Fort Bragg, NC 1998-2001"></textarea>
+    </label>
+    <label for="format">Preferred format
+      <select id="format" name="format">
+        <option>Digital PDF ($39)</option>
+        <option>Unframed 18x24 ($69)</option>
+        <option>Unframed 24x36 ($89)</option>
+        <option>Framed 18x24 ($139)</option>
+        <option>Just asking / gift inquiry</option>
+      </select>
+    </label>
+    <label for="notes">Notes
+      <textarea id="notes" name="notes" rows="4"></textarea>
+    </label>
+    <button type="submit">Send Request</button>
+  </form>
+  <p class="disclaimer">Military World Travel is an independent business and is not affiliated with, endorsed by, or sponsored by the U.S. Army, the Department of Defense, or any U.S. government agency. Clean geographic duty-station maps do not use official Army seals, emblems, or insignia.</p>
+</main>
+</body>
+</html>
