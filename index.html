@@ -3,14 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Military World Travel — USAREUR Germany</title>
-<link rel="icon" href="/favicon.ico" sizes="any"/>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-<meta name="description" content="Interactive map of U.S. Army installations in Germany. Explore posts, hospitals, and community memories, and request a custom career map."/>
-<meta property="og:title" content="Military World Travel"/>
-<meta property="og:description" content="Interactive map of U.S. Army installations in Germany. Explore posts, hospitals, and community memories, and request a custom career map."/>
-<meta property="og:image" content="https://military-world-travel.netlify.app/mwt-icon.png"/>
+<title>Duty Station Memory Map — USAREUR Germany</title>
+<link rel="icon" href="data:,"/>
+<meta name="description" content="Free interactive historical map of U.S. Army installations in Germany and Vicenza, Italy. Explore posts, hospitals, and community memories, or request a free gift map."/>
+<meta property="og:title" content="Duty Station Memory Map"/>
+<meta property="og:description" content="Free interactive historical map of U.S. Army installations in Germany and Vicenza, Italy. Explore posts, hospitals, and community memories, or request a free gift map."/>
 <style>
 /* required styles */
 
@@ -707,7 +704,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;display:
 #contrib-err{color:#A61B12;font-size:13px;margin-top:10px;display:none}
 #contrib-done{display:none;text-align:center;padding:18px 4px}
 #contrib-pickbar{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:5001;background:#04294A;color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;display:none;max-width:92vw}
-.mwt-hide{position:absolute!important;left:-9999px!important}
+.honeypot-hide{position:absolute!important;left:-9999px!important}
 #header .sub{font-size:11px;opacity:.65}
 .header-links{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center}
 a.gift-link{display:inline-block;margin-top:1px;padding:6px 8px 6px 0;font-size:12px;line-height:1.3;color:rgba(255,255,255,.88);text-decoration:underline;text-underline-offset:2px}
@@ -766,15 +763,19 @@ input[type=range]{width:100%;accent-color:#EF9F27;cursor:pointer}
 .zoom-btns button{font-size:11px;padding:5px 10px;border-radius:12px;border:1px solid #ddd;background:#f5f5f5;cursor:pointer;text-align:left}
 .zoom-btns button:hover{background:#e8e8e8}
 </style>
+<style>
+#header h1,.site-name,header h1{line-height:1.3}
+.site-name{font-size:21px;font-weight:600;color:#fff;text-decoration:none}
+</style>
 </head>
 <body>
 <div id="header">
   <div>
-    <h1><img src="/mwt-logo-header-reversed.svg" alt="Military World Travel" width="178" height="46"/></h1>
+    <h1><span class="site-name">Duty Station Memory Map</span></h1>
     <div class="sub">U.S. Army Installations — Germany and Vicenza, Italy · Use the year slider to travel through time</div>
     <nav class="header-links" aria-label="Gift maps">
       <a class="gift-link" href="/sample-gift-map.html">Sample gift map</a>
-      <a class="gift-link" href="/request-map.html">Request a custom map</a>
+      <a class="gift-link" href="/request-map.html">Request a free gift map</a>
     </nav>
   </div>
   <button id="header-contribute" type="button" onclick="openContribute()">Add what you remember</button>
@@ -854,7 +855,7 @@ input[type=range]{width:100%;accent-color:#EF9F27;cursor:pointer}
     </div>
   </div>
 </div>
-<footer id="site-footer">Military World Travel is an independent business and is not affiliated with, endorsed by, or sponsored by the U.S. Army, the Department of Defense, or any U.S. government agency.</footer>
+<footer id="site-footer">This is a free, noncommercial site. It is not affiliated with, endorsed by, or sponsored by the U.S. Army, the Department of Defense, or any U.S. government agency.</footer>
 
 <script>
 /* @preserve
@@ -1363,10 +1364,10 @@ setTimeout(function(){map.invalidateSize();},200);
 <form id="contribution" name="contribution" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return sendContribution(event)">
 <input type="hidden" name="form-name" value="contribution"/>
 <input type="hidden" name="place_id"/>
-<input type="hidden" name="subject" value="New Military World Travel contribution"/>
-<div class="mwt-hide"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"/></label></div>
+<input type="hidden" name="subject" value="New historical map contribution"/>
+<div class="honeypot-hide"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"/></label></div>
 <h2 id="contrib-title">Add what you remember</h2>
-<p class="lead">No one remembers everything. Share the part you know from your time there. Each accepted contribution earns credit toward a discount on a printed map.</p>
+<p class="lead">No one remembers everything. Share the part you know from your time there.</p>
 <label for="c-place">Place</label>
 <input id="c-place" type="text" name="place" required placeholder="Post, kaserne, hospital, housing area, school"/>
 <label for="c-kind">What are you adding?</label>
@@ -1419,9 +1420,9 @@ setTimeout(function(){map.invalidateSize();},200);
 <input type="hidden" name="suggested_lat"/><input type="hidden" name="suggested_lon"/>
 <div class="row">
 <div><label for="c-name">Name to show <span class="opt">(optional)</span></label><input id="c-name" type="text" name="display_name" autocomplete="name"/></div>
-<div><label for="c-mail">Email</label><input id="c-mail" type="email" name="email" required autocomplete="email"/><div class="hint">Used for credit and your discount. Not published.</div></div>
+<div><label for="c-mail">Email</label><input id="c-mail" type="email" name="email" required autocomplete="email"/><div class="hint">Used only to contact you about your contribution. Not published.</div></div>
 </div>
-<label class="agree"><input type="checkbox" name="rights_ok" value="yes" required/><span>This is my own memory, or I took this photo or have the right to share it. Military World Travel may publish, edit, and use it on the site and in printed products, with credit if I gave a name.</span></label>
+<label class="agree"><input type="checkbox" name="rights_ok" value="yes" required/><span>This is my own memory, or I took this photo or have the right to share it. This noncommercial site may publish and edit it on this site, with credit if I gave a name.</span></label>
 <label class="agree"><input type="checkbox" name="safety_ok" value="yes" required/><span>It includes no current security details, such as gate procedures, cameras, guard routines, or restricted areas, no current troop or mission details, and no private home addresses or personal information about other people.</span></label>
 <div id="contrib-err" role="alert"></div>
 <div class="actions"><button id="contrib-cancel" type="button" onclick="closeContribute()">Cancel</button><button id="contrib-send" type="submit">Send for review</button></div>

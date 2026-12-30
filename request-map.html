@@ -3,14 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Request a Custom Career Map | Military World Travel</title>
-<link rel="icon" href="/favicon.ico" sizes="any"/>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-<meta name="description" content="Request a custom duty-station career map for a retirement, farewell, PCS, or family keepsake."/>
-<meta property="og:title" content="Request a Custom Career Map"/>
-<meta property="og:description" content="Request a custom duty-station career map for a retirement, farewell, PCS, or family keepsake."/>
-<meta property="og:image" content="https://military-world-travel.netlify.app/mwt-icon.png"/>
+<title>Request a Free Gift Map | Duty Station Memory Map</title>
+<link rel="icon" href="data:,"/>
+<meta name="description" content="Request a free digital duty-station gift map for a retirement, farewell, PCS, or family keepsake."/>
+<meta property="og:title" content="Request a Free Gift Map"/>
+<meta property="og:description" content="Request a free digital duty-station gift map for a retirement, farewell, PCS, or family keepsake."/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -144,20 +141,24 @@ button:hover{background:#0B3C66}
   h2{font-size:24px}
 }
 </style>
+<style>
+#header h1,.site-name,header h1{line-height:1.3}
+.site-name{font-size:21px;font-weight:600;color:#fff;text-decoration:none}
+</style>
 </head>
 <body>
 <header>
-  <h1><a href="/"><img src="/mwt-logo-header-reversed.svg" alt="Military World Travel" width="178" height="46"/></a></h1>
+  <h1><a class="site-name" href="/">Duty Station Memory Map</a></h1>
   <nav>
     <a href="/">Home</a>
     <a href="/sample-gift-map.html">Sample gift map</a>
   </nav>
 </header>
 <main>
-  <p class="kicker">Custom career map</p>
-  <h2>Request a Custom Career Map</h2>
-  <p class="lead">Tell us about the service member and the places they served. We will reply by email with next steps. No payment is taken on this form.</p>
-  <form name="custom-map-request" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+  <p class="kicker">Free gift map</p>
+  <h2>Request a Free Gift Map</h2>
+  <p class="lead">Tell us about the service member and the places they served. Every map is a free gift. There is no charge, and we will not ask for payment, donations, or tips. We will reply by email to confirm the details.</p>
+  <form name="custom-map-request" method="POST" action="/thank-you.html" data-netlify="false" onsubmit="return false;" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="custom-map-request"/>
     <p class="hide"><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
     <label for="requester_name">Your name
@@ -180,21 +181,15 @@ button:hover{background:#0B3C66}
     <label for="duty_stations">Duty stations and years
       <textarea id="duty_stations" name="duty_stations" rows="6" placeholder="Example: Fort Bragg, NC 1998-2001"></textarea>
     </label>
-    <label for="format">Preferred format
-      <select id="format" name="format">
-        <option>Digital PDF ($39)</option>
-        <option>Unframed 18x24 ($69)</option>
-        <option>Unframed 24x36 ($89)</option>
-        <option>Framed 18x24 ($139)</option>
-        <option>Just asking / gift inquiry</option>
-      </select>
-    </label>
+    <p style="margin-top:20px"><strong>Format:</strong> Free digital PDF. You can save it or print a copy yourself.</p>
+    <input type="hidden" name="format" value="Free digital PDF"/>
+
     <label for="notes">Notes
-      <textarea id="notes" name="notes" rows="4"></textarea>
+      <textarea id="notes" name="notes" rows="4" placeholder="Personal memories or a short message. Maps do not include official seals, emblems, or unit insignia."></textarea>
     </label>
-    <button type="submit">Send Request</button>
+    <button type="submit">Send Free Gift Request</button>
   </form>
-  <p class="disclaimer">Military World Travel is an independent business and is not affiliated with, endorsed by, or sponsored by the U.S. Army, the Department of Defense, or any U.S. government agency. Clean geographic duty-station maps do not use official Army seals, emblems, or insignia.</p>
+  <p class="disclaimer">This is a free, noncommercial site. It is not affiliated with, endorsed by, or sponsored by the U.S. Army, the Department of Defense, or any U.S. government agency. Clean geographic duty-station maps do not use official Army seals, emblems, or insignia.</p>
 </main>
 </body>
 </html>
